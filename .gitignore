@@ -1,0 +1,23 @@
+# Compiler outputs
+/compiler
+/a.out
+/*.s
+/generated.c
+
+# Test and runtime artifacts
+/tests/tmp/
+__pycache__/
+*.py[cod]
+
+# Local environments and editor state
+.venv/
+.env
+.env.*
+.idea/
+.vscode/
+*.swp
+*~
+
+# Platform metadata
+.DS_Store
+Thumbs.db
